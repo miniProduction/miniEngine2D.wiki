@@ -113,7 +113,8 @@ MiniImage\* MiniEngine.loadBMPImage(const char\* path);
 
 MiniEngine.saveArchive
 ## **日志：**
-MiniEngine.log()
+MiniEngine.log() //只输出所输入的字符串  
+MiniEngine.logDetail() //输出带调试信息和所输入的字符串
 
 MiniEngine.setIsShowLog(bool) //是否显示log
 
