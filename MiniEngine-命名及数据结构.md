@@ -33,7 +33,7 @@ MiniEngine.drawImage(const MiniImage&,int x,int y,double rotateAng,double scaleX
 
 MiniEngine.drawLine(int x0,int y0,int x1,int y1,const MiniColor&);
 
-MiniEngine.drawRect(int x0,int y0,int width,int height,cosnt MiniColor&); //从左上角开始计算坐标值
+MiniEngine.drawRect(int x,int y,int width,int height,cosnt MiniColor&); //从左上角开始计算坐标值
 
 MiniEngine.drawCircle(int x,int y,int r,const MiniColor&);
 
