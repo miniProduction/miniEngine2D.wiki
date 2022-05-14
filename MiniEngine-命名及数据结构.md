@@ -29,7 +29,7 @@ MiniEngine.update(); //逻辑帧更新函数
 
 MiniEngine.clearScreen(); //清屏函数
 
-MiniEngine.drawImage(const MiniImage&,int x,int y);
+MiniEngine.drawImage(const MiniImage&,int x,int y,double rotateAng,double scaleX,double scaleY);
 
 MiniEngine.drawLine(int x0,int y0,int x1,int y1,const MiniColor&);
 
