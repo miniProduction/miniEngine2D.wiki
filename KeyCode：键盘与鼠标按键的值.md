@@ -1,3 +1,5 @@
+我们用的键盘映射和win32编程的虚拟键码几乎一样
+[虚拟键代码](https://learn.microsoft.com/zh-cn/windows/win32/inputdev/virtual-key-codes?source=recommendations)
 enum KeyCode {
 	MouseLeft = 1,
 	MouseRight,
